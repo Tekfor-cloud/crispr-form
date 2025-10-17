@@ -1,6 +1,6 @@
 {
     "name": "Crispr-form",
-    "version": "16.0.0.0.1",
+    "version": "17.0.0.0.1",
     "category": "form view",
     "author": "Article714",
     "license": "LGPL-3",
